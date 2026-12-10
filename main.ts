@@ -6,17 +6,17 @@
 //
 // The excuse is built to the judge's brief: a one-line excuse for being
 // late first, then funnier, more human, more original, and drier / more
-// specific / more surprising than a generic template. Ana is owed dinner,
-// the lateness is a precise 26 minutes, the lasagne sliding off the bike
-// is the visual cause, six dogs following the latecomer to her door is
-// the escalation arriving in person, and tomorrow's sequel is the cost
-// still running tomorrow — with the twist word last and no coda after it.
+// specific / more surprising than a generic template. Marta is owed a
+// payroll run, the lateness is a precise 24 minutes, the cabbie stopping
+// for confession is the visual cause, and his meter still charging by
+// the psalm is the concrete cost still running now — twist word last,
+// no coda after it.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "Ana, 26 minutes late to dinner — lasagne slid off my bike and six dogs followed me here for tomorrow's sequel.";
+  "Marta, 24 minutes late to payroll — my cabbie stopped for confession and his meter is still charging me by the psalm.";
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 const outputPath = join(outputDir, "entry.txt");
